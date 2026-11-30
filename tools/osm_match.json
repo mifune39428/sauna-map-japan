@@ -83,19 +83,19 @@
   "website": "",
   "phone": ""
  },
- "493": {
-  "osm_name": "天王温泉くらら",
-  "dist_m": 6,
-  "sim": 0.67,
-  "website": "",
-  "phone": ""
- },
  "571": {
   "osm_name": "フォレスタ鳥海",
   "dist_m": 23,
   "sim": 0.7,
   "website": "https://foresta-chokai.com/",
   "phone": "+81 184-58-2888"
+ },
+ "493": {
+  "osm_name": "天王温泉くらら",
+  "dist_m": 6,
+  "sim": 0.67,
+  "website": "",
+  "phone": ""
  },
  "7051": {
   "osm_name": "玉川温泉",
@@ -230,9 +230,9 @@
   "website": "",
   "phone": ""
  },
- "547": {
-  "osm_name": "湯とぴあ雁の里温泉",
-  "dist_m": 17,
+ "7131": {
+  "osm_name": "安楽温泉",
+  "dist_m": 9,
   "sim": 1.0,
   "website": "",
   "phone": ""
@@ -244,9 +244,9 @@
   "website": "https://www.city.yokote.lg.jp/shisetsu/1001528/1002618.html",
   "phone": "+81-182-25-3801"
  },
- "7131": {
-  "osm_name": "安楽温泉",
-  "dist_m": 9,
+ "547": {
+  "osm_name": "湯とぴあ雁の里温泉",
+  "dist_m": 17,
   "sim": 1.0,
   "website": "",
   "phone": ""
@@ -265,6 +265,13 @@
   "website": "",
   "phone": ""
  },
+ "524": {
+  "osm_name": "かくのだて温泉",
+  "dist_m": 23,
+  "sim": 1.0,
+  "website": "http://oogiri.co.jp/onsen/",
+  "phone": "+81 187-52-2222"
+ },
  "6679": {
   "osm_name": "ホテル鹿角",
   "dist_m": 54,
@@ -278,13 +285,6 @@
   "sim": 0.73,
   "website": "",
   "phone": ""
- },
- "524": {
-  "osm_name": "かくのだて温泉",
-  "dist_m": 23,
-  "sim": 1.0,
-  "website": "http://oogiri.co.jp/onsen/",
-  "phone": "+81 187-52-2222"
  },
  "574": {
   "osm_name": "鳥海荘",
@@ -314,19 +314,19 @@
   "website": "",
   "phone": ""
  },
- "486": {
-  "osm_name": "打当温泉 マタギの湯",
-  "dist_m": 81,
-  "sim": 1.0,
-  "website": "",
-  "phone": ""
- },
  "549": {
   "osm_name": "ゆとりおん大雄",
   "dist_m": 9,
   "sim": 1.0,
   "website": "https://www.city.yokote.lg.jp/shisetsu/1001528/1002633.html",
   "phone": "+81 182 52 2188"
+ },
+ "486": {
+  "osm_name": "打当温泉 マタギの湯",
+  "dist_m": 81,
+  "sim": 1.0,
+  "website": "",
+  "phone": ""
  },
  "550": {
   "osm_name": "かしわ温泉",
@@ -342,13 +342,6 @@
   "website": "",
   "phone": ""
  },
- "4872": {
-  "osm_name": "由利の里交流センター;ゆりえもん",
-  "dist_m": 20,
-  "sim": 0.97,
-  "website": "",
-  "phone": ""
- },
  "9101": {
   "osm_name": "大湯温泉「阿部旅館」",
   "dist_m": 45,
@@ -356,10 +349,10 @@
   "website": "",
   "phone": ""
  },
- "453": {
-  "osm_name": "湯らくの宿のしろ",
+ "4872": {
+  "osm_name": "由利の里交流センター;ゆりえもん",
   "dist_m": 20,
-  "sim": 1.0,
+  "sim": 0.97,
   "website": "",
   "phone": ""
  },
@@ -376,6 +369,13 @@
   "sim": 1.0,
   "website": "http://www.yokote.co.jp/annex/",
   "phone": "+81 182 32 7777"
+ },
+ "453": {
+  "osm_name": "湯らくの宿のしろ",
+  "dist_m": 20,
+  "sim": 1.0,
+  "website": "",
+  "phone": ""
  },
  "4829": {
   "osm_name": "アネックスロイヤルホテル",
@@ -503,6 +503,13 @@
   "website": "https://yokote.co.jp/yuyu/",
   "phone": "+81 182 32 7777"
  },
+ "81793": {
+  "osm_name": "ホテルメルディア秋田",
+  "dist_m": 16,
+  "sim": 0.62,
+  "website": "",
+  "phone": "+81 18 865 7111"
+ },
  "25030": {
   "osm_name": "結いの宿 別邸 つばき",
   "dist_m": 9,
@@ -516,13 +523,6 @@
   "sim": 1.0,
   "website": "https://hmihotelgroup.com/hotelwellness-yokoteji/",
   "phone": ""
- },
- "81793": {
-  "osm_name": "ホテルメルディア秋田",
-  "dist_m": 16,
-  "sim": 0.62,
-  "website": "",
-  "phone": "+81 18 865 7111"
  },
  "463": {
   "osm_name": "湯瀬ふれあいセンター",
@@ -538,17 +538,17 @@
   "website": "",
   "phone": ""
  },
- "11978": {
-  "osm_name": "ホテルミナミ",
-  "dist_m": 8,
-  "sim": 0.75,
-  "website": "",
-  "phone": ""
- },
  "86545": {
   "osm_name": "湯の宿 元湯くらぶ",
   "dist_m": 29,
   "sim": 0.76,
+  "website": "",
+  "phone": ""
+ },
+ "11978": {
+  "osm_name": "ホテルミナミ",
+  "dist_m": 8,
+  "sim": 0.75,
   "website": "",
   "phone": ""
  },
@@ -699,17 +699,17 @@
   "website": "",
   "phone": ""
  },
- "10100": {
-  "osm_name": "ジョイフィット 八戸",
-  "dist_m": 11,
-  "sim": 0.9,
-  "website": "",
-  "phone": ""
- },
  "81775": {
   "osm_name": "アオーネ白神",
   "dist_m": 139,
   "sim": 0.77,
+  "website": "",
+  "phone": ""
+ },
+ "10100": {
+  "osm_name": "ジョイフィット 八戸",
+  "dist_m": 11,
+  "sim": 0.9,
   "website": "",
   "phone": ""
  },
@@ -762,17 +762,17 @@
   "website": "",
   "phone": ""
  },
- "397": {
-  "osm_name": "不老ふ死温泉",
-  "dist_m": 26,
-  "sim": 0.73,
-  "website": "",
-  "phone": ""
- },
  "4801": {
   "osm_name": "りんごのゆ吹上店",
   "dist_m": 5,
   "sim": 1.0,
+  "website": "",
+  "phone": ""
+ },
+ "397": {
+  "osm_name": "不老ふ死温泉",
+  "dist_m": 26,
+  "sim": 0.73,
   "website": "",
   "phone": ""
  },
@@ -846,16 +846,16 @@
   "website": "",
   "phone": ""
  },
- "380": {
-  "osm_name": "ポパイ温泉",
-  "dist_m": 19,
+ "6368": {
+  "osm_name": "あすなろ温泉",
+  "dist_m": 9,
   "sim": 1.0,
   "website": "",
   "phone": ""
  },
- "6368": {
-  "osm_name": "あすなろ温泉",
-  "dist_m": 9,
+ "380": {
+  "osm_name": "ポパイ温泉",
+  "dist_m": 19,
   "sim": 1.0,
   "website": "",
   "phone": ""
@@ -874,13 +874,6 @@
   "website": "",
   "phone": ""
  },
- "356": {
-  "osm_name": "桂木温泉",
-  "dist_m": 3,
-  "sim": 1.0,
-  "website": "",
-  "phone": ""
- },
  "355": {
   "osm_name": "つくだ温泉 ゆ～ぽっぽ",
   "dist_m": 4,
@@ -888,9 +881,9 @@
   "website": "https://yu-poppo.net/",
   "phone": "+81 17 744 4210"
  },
- "391": {
-  "osm_name": "紅葉の湯",
-  "dist_m": 6,
+ "356": {
+  "osm_name": "桂木温泉",
+  "dist_m": 3,
   "sim": 1.0,
   "website": "",
   "phone": ""
@@ -902,9 +895,9 @@
   "website": "",
   "phone": ""
  },
- "80466": {
-  "osm_name": "中泊町総合福祉健康センター 湯らぱーく",
-  "dist_m": 36,
+ "391": {
+  "osm_name": "紅葉の湯",
+  "dist_m": 6,
   "sim": 1.0,
   "website": "",
   "phone": ""
@@ -913,6 +906,13 @@
   "osm_name": "スパハウス;ろっかぽっか",
   "dist_m": 2,
   "sim": 0.96,
+  "website": "",
+  "phone": ""
+ },
+ "80466": {
+  "osm_name": "中泊町総合福祉健康センター 湯らぱーく",
+  "dist_m": 36,
+  "sim": 1.0,
   "website": "",
   "phone": ""
  },
@@ -965,16 +965,16 @@
   "website": "",
   "phone": ""
  },
- "385": {
-  "osm_name": "はたけのゆっこ",
-  "dist_m": 5,
+ "4812": {
+  "osm_name": "柳湯",
+  "dist_m": 3,
   "sim": 1.0,
   "website": "",
   "phone": ""
  },
- "4812": {
-  "osm_name": "柳湯",
-  "dist_m": 3,
+ "385": {
+  "osm_name": "はたけのゆっこ",
+  "dist_m": 5,
   "sim": 1.0,
   "website": "",
   "phone": ""
@@ -993,19 +993,19 @@
   "website": "",
   "phone": ""
  },
- "9093": {
-  "osm_name": "ホテルイマルカ八戸",
-  "dist_m": 188,
-  "sim": 0.6,
-  "website": "http://imaruka.com",
-  "phone": "+81 178 43 0123"
- },
  "371": {
   "osm_name": "天間林温泉",
   "dist_m": 7,
   "sim": 1.0,
   "website": "",
   "phone": ""
+ },
+ "9093": {
+  "osm_name": "ホテルイマルカ八戸",
+  "dist_m": 188,
+  "sim": 0.6,
+  "website": "http://imaruka.com",
+  "phone": "+81 178 43 0123"
  },
  "6894": {
   "osm_name": "五戸まきば温泉",
@@ -1021,10 +1021,10 @@
   "website": "",
   "phone": ""
  },
- "4509": {
-  "osm_name": "木崎野温泉",
-  "dist_m": 1,
-  "sim": 1.0,
+ "363": {
+  "osm_name": "仙寿;鶴亀温泉",
+  "dist_m": 28,
+  "sim": 0.89,
   "website": "",
   "phone": ""
  },
@@ -1035,16 +1035,9 @@
   "website": "",
   "phone": ""
  },
- "363": {
-  "osm_name": "仙寿;鶴亀温泉",
-  "dist_m": 28,
-  "sim": 0.89,
-  "website": "",
-  "phone": ""
- },
- "329": {
-  "osm_name": "おおま温泉海峡保養センター",
-  "dist_m": 26,
+ "4509": {
+  "osm_name": "木崎野温泉",
+  "dist_m": 1,
   "sim": 1.0,
   "website": "",
   "phone": ""
@@ -1063,6 +1056,13 @@
   "website": "",
   "phone": ""
  },
+ "329": {
+  "osm_name": "おおま温泉海峡保養センター",
+  "dist_m": 26,
+  "sim": 1.0,
+  "website": "",
+  "phone": ""
+ },
  "7160": {
   "osm_name": "上北さくら温泉",
   "dist_m": 4,
@@ -1077,17 +1077,17 @@
   "website": "",
   "phone": ""
  },
- "6367": {
-  "osm_name": "長生湯",
-  "dist_m": 1,
-  "sim": 1.0,
-  "website": "",
-  "phone": ""
- },
  "6307": {
   "osm_name": "下田温泉;ゆーらくえん",
   "dist_m": 9,
   "sim": 0.95,
+  "website": "",
+  "phone": ""
+ },
+ "6367": {
+  "osm_name": "長生湯",
+  "dist_m": 1,
+  "sim": 1.0,
   "website": "",
   "phone": ""
  },
@@ -1119,20 +1119,6 @@
   "website": "https://sr-onsen.com/",
   "phone": "+81 173 56 4126"
  },
- "7101": {
-  "osm_name": "るいけ源泉　えんの湯",
-  "dist_m": 3,
-  "sim": 1.0,
-  "website": "",
-  "phone": ""
- },
- "413": {
-  "osm_name": "奥入瀬 森のホテル",
-  "dist_m": 6,
-  "sim": 1.0,
-  "website": "",
-  "phone": ""
- },
  "375": {
   "osm_name": "ほっとプラザ;杉の子温泉",
   "dist_m": 19,
@@ -1147,6 +1133,13 @@
   "website": "",
   "phone": ""
  },
+ "7101": {
+  "osm_name": "るいけ源泉　えんの湯",
+  "dist_m": 3,
+  "sim": 1.0,
+  "website": "",
+  "phone": ""
+ },
  "4598": {
   "osm_name": "タカラの湯",
   "dist_m": 29,
@@ -1154,9 +1147,23 @@
   "website": "",
   "phone": ""
  },
+ "413": {
+  "osm_name": "奥入瀬 森のホテル",
+  "dist_m": 6,
+  "sim": 1.0,
+  "website": "",
+  "phone": ""
+ },
  "6370": {
   "osm_name": "大福温泉",
   "dist_m": 3,
+  "sim": 1.0,
+  "website": "",
+  "phone": ""
+ },
+ "4877": {
+  "osm_name": "湯ートピア小中野",
+  "dist_m": 14,
   "sim": 1.0,
   "website": "",
   "phone": ""
@@ -1182,13 +1189,6 @@
   "website": "",
   "phone": ""
  },
- "4877": {
-  "osm_name": "湯ートピア小中野",
-  "dist_m": 14,
-  "sim": 1.0,
-  "website": "",
-  "phone": ""
- },
  "343": {
   "osm_name": "平内いきいき健康館;よごしやま温泉",
   "dist_m": 20,
@@ -1196,17 +1196,17 @@
   "website": "",
   "phone": ""
  },
- "338": {
-  "osm_name": "湯の沢温泉;ちゃぽらっと",
-  "dist_m": 36,
-  "sim": 0.96,
-  "website": "",
-  "phone": ""
- },
  "6541": {
   "osm_name": "猿倉温泉",
   "dist_m": 13,
   "sim": 0.67,
+  "website": "",
+  "phone": ""
+ },
+ "338": {
+  "osm_name": "湯の沢温泉;ちゃぽらっと",
+  "dist_m": 36,
+  "sim": 0.96,
   "website": "",
   "phone": ""
  },
@@ -1220,6 +1220,13 @@
  "6366": {
   "osm_name": "徳の湯温泉",
   "dist_m": 7,
+  "sim": 1.0,
+  "website": "",
+  "phone": ""
+ },
+ "6238": {
+  "osm_name": "花咲温泉",
+  "dist_m": 20,
   "sim": 1.0,
   "website": "",
   "phone": ""
@@ -1238,33 +1245,12 @@
   "website": "",
   "phone": ""
  },
- "6238": {
-  "osm_name": "花咲温泉",
-  "dist_m": 20,
-  "sim": 1.0,
-  "website": "",
-  "phone": ""
- },
  "6216": {
   "osm_name": "桜ヶ丘温泉",
   "dist_m": 3,
   "sim": 1.0,
   "website": "",
   "phone": "0172-88-0500"
- },
- "437": {
-  "osm_name": "バーデハウスふくち",
-  "dist_m": 13,
-  "sim": 1.0,
-  "website": "",
-  "phone": ""
- },
- "396": {
-  "osm_name": "平川温泉",
-  "dist_m": 32,
-  "sim": 1.0,
-  "website": "",
-  "phone": ""
  },
  "354": {
   "osm_name": "あづましの里温泉;いい湯だな",
@@ -1276,6 +1262,20 @@
  "6966": {
   "osm_name": "六ヶ所村老人福祉センター",
   "dist_m": 15,
+  "sim": 1.0,
+  "website": "",
+  "phone": ""
+ },
+ "437": {
+  "osm_name": "バーデハウスふくち",
+  "dist_m": 13,
+  "sim": 1.0,
+  "website": "",
+  "phone": ""
+ },
+ "396": {
+  "osm_name": "平川温泉",
+  "dist_m": 32,
   "sim": 1.0,
   "website": "",
   "phone": ""
@@ -1301,13 +1301,6 @@
   "website": "",
   "phone": ""
  },
- "12388": {
-  "osm_name": "油川温泉",
-  "dist_m": 5,
-  "sim": 1.0,
-  "website": "",
-  "phone": ""
- },
  "340": {
   "osm_name": "よこはま温泉;横浜町老人福祉センター",
   "dist_m": 5,
@@ -1318,6 +1311,13 @@
  "334": {
   "osm_name": "石神温泉",
   "dist_m": 14,
+  "sim": 1.0,
+  "website": "",
+  "phone": ""
+ },
+ "12388": {
+  "osm_name": "油川温泉",
+  "dist_m": 5,
   "sim": 1.0,
   "website": "",
   "phone": ""
@@ -1343,16 +1343,16 @@
   "website": "",
   "phone": ""
  },
- "6755": {
-  "osm_name": "ゆったり温泉",
-  "dist_m": 13,
+ "365": {
+  "osm_name": "じょっぱり温泉",
+  "dist_m": 3,
   "sim": 1.0,
   "website": "",
   "phone": ""
  },
- "365": {
-  "osm_name": "じょっぱり温泉",
-  "dist_m": 3,
+ "6755": {
+  "osm_name": "ゆったり温泉",
+  "dist_m": 13,
   "sim": 1.0,
   "website": "",
   "phone": ""
@@ -1483,18 +1483,18 @@
   "website": "",
   "phone": ""
  },
- "5604": {
-  "osm_name": "中町フジグランドホテル",
-  "dist_m": 7,
-  "sim": 1.0,
-  "website": "https://www.fujigrandhotel.co.jp/",
-  "phone": ""
- },
  "8169": {
   "osm_name": "ホテル双葉邸",
   "dist_m": 18,
   "sim": 1.0,
   "website": "",
+  "phone": ""
+ },
+ "5604": {
+  "osm_name": "中町フジグランドホテル",
+  "dist_m": 7,
+  "sim": 1.0,
+  "website": "https://www.fujigrandhotel.co.jp/",
   "phone": ""
  },
  "94264": {
@@ -1529,6 +1529,13 @@
   "osm_name": "バイパスサウナ",
   "dist_m": 19,
   "sim": 1.0,
+  "website": "",
+  "phone": ""
+ },
+ "726": {
+  "osm_name": "いいざか;花ももの湯",
+  "dist_m": 4,
+  "sim": 0.58,
   "website": "",
   "phone": ""
  },
@@ -1616,18 +1623,18 @@
   "website": "",
   "phone": ""
  },
- "80930": {
-  "osm_name": "あゆり温泉",
-  "dist_m": 36,
-  "sim": 1.0,
-  "website": "",
-  "phone": ""
- },
  "870": {
   "osm_name": "ホテルα-1 いわき",
   "dist_m": 171,
   "sim": 0.6,
   "website": "https://www.alpha-1.co.jp/iwaki/",
+  "phone": ""
+ },
+ "80930": {
+  "osm_name": "あゆり温泉",
+  "dist_m": 36,
+  "sim": 1.0,
+  "website": "",
   "phone": ""
  },
  "5105": {
@@ -1693,16 +1700,16 @@
   "website": "",
   "phone": ""
  },
- "84232": {
-  "osm_name": "ホテルなみえ",
-  "dist_m": 2,
+ "813": {
+  "osm_name": "かわうちの湯",
+  "dist_m": 28,
   "sim": 1.0,
   "website": "",
   "phone": ""
  },
- "813": {
-  "osm_name": "かわうちの湯",
-  "dist_m": 28,
+ "84232": {
+  "osm_name": "ホテルなみえ",
+  "dist_m": 2,
   "sim": 1.0,
   "website": "",
   "phone": ""
@@ -1819,11 +1826,11 @@
   "website": "",
   "phone": "0246-43-1111"
  },
- "8171": {
-  "osm_name": "きらくや",
-  "dist_m": 19,
-  "sim": 0.73,
-  "website": "http://www.kirakuya-inn.co.jp/ewelcome.stm",
+ "12462": {
+  "osm_name": "いわせ悠久の里",
+  "dist_m": 121,
+  "sim": 1.0,
+  "website": "",
   "phone": ""
  },
  "8165": {
@@ -1840,11 +1847,11 @@
   "website": "https://www.hatagoinn.com/hfh/",
   "phone": "+81 240 28 0011"
  },
- "12462": {
-  "osm_name": "いわせ悠久の里",
-  "dist_m": 121,
-  "sim": 1.0,
-  "website": "",
+ "8171": {
+  "osm_name": "きらくや",
+  "dist_m": 19,
+  "sim": 0.73,
+  "website": "http://www.kirakuya-inn.co.jp/ewelcome.stm",
   "phone": ""
  },
  "79143": {
@@ -1854,19 +1861,19 @@
   "website": "",
   "phone": ""
  },
- "31201": {
-  "osm_name": "五峰荘",
-  "dist_m": 7,
-  "sim": 1.0,
-  "website": "",
-  "phone": ""
- },
  "767": {
   "osm_name": "磐梯山温泉ホテル",
   "dist_m": 12,
   "sim": 0.67,
   "website": "https://hoshinoresorts.com/ja/hotels/bandai",
   "phone": "+81-50-3134-8094"
+ },
+ "31201": {
+  "osm_name": "五峰荘",
+  "dist_m": 7,
+  "sim": 1.0,
+  "website": "",
+  "phone": ""
  },
  "8791": {
   "osm_name": "ホテル西山",
@@ -1896,6 +1903,13 @@
   "website": "https://tadamimachiyu.com/",
   "phone": "0241-82-2393"
  },
+ "9040": {
+  "osm_name": "双葉の杜",
+  "dist_m": 27,
+  "sim": 0.73,
+  "website": "",
+  "phone": ""
+ },
  "8157": {
   "osm_name": "オーベルジュ鈴鐘",
   "dist_m": 17,
@@ -1910,10 +1924,10 @@
   "website": "https://www.matsu21.net/~m-bandai/",
   "phone": "0242-64-3911"
  },
- "9040": {
-  "osm_name": "双葉の杜",
-  "dist_m": 27,
-  "sim": 0.73,
+ "8162": {
+  "osm_name": "福島グリーンパレス",
+  "dist_m": 10,
+  "sim": 0.84,
   "website": "",
   "phone": ""
  },
@@ -1921,13 +1935,6 @@
   "osm_name": "Jヴィレッジ",
   "dist_m": 2,
   "sim": 0.71,
-  "website": "",
-  "phone": ""
- },
- "8162": {
-  "osm_name": "福島グリーンパレス",
-  "dist_m": 10,
-  "sim": 0.84,
   "website": "",
   "phone": ""
  },
@@ -2113,17 +2120,17 @@
   "website": "",
   "phone": ""
  },
- "573": {
-  "osm_name": "珠玉の湯 薬師堂温泉",
-  "dist_m": 11,
-  "sim": 0.6,
-  "website": "",
-  "phone": ""
- },
  "576": {
   "osm_name": "しゃくなげの湯っこ;五葉温泉",
   "dist_m": 26,
   "sim": 0.96,
+  "website": "",
+  "phone": ""
+ },
+ "573": {
+  "osm_name": "珠玉の湯 薬師堂温泉",
+  "dist_m": 11,
+  "sim": 0.6,
   "website": "",
   "phone": ""
  },
@@ -2155,17 +2162,17 @@
   "website": "https://www.hanamakionsen.co.jp/hanamaki/",
   "phone": ""
  },
- "569": {
-  "osm_name": "金ヶ崎温泉;駒子の湯",
-  "dist_m": 7,
-  "sim": 0.8,
-  "website": "",
-  "phone": ""
- },
  "5391": {
   "osm_name": "おらほの温泉",
   "dist_m": 19,
   "sim": 1.0,
+  "website": "",
+  "phone": ""
+ },
+ "569": {
+  "osm_name": "金ヶ崎温泉;駒子の湯",
+  "dist_m": 7,
+  "sim": 0.8,
   "website": "",
   "phone": ""
  },
@@ -2190,17 +2197,17 @@
   "website": "",
   "phone": ""
  },
- "5396": {
-  "osm_name": "須川高原温泉",
-  "dist_m": 60,
-  "sim": 1.0,
-  "website": "",
-  "phone": ""
- },
  "489": {
   "osm_name": "八幡平温泉館;森乃湯",
   "dist_m": 6,
   "sim": 0.95,
+  "website": "",
+  "phone": ""
+ },
+ "5396": {
+  "osm_name": "須川高原温泉",
+  "dist_m": 60,
+  "sim": 1.0,
   "website": "",
   "phone": ""
  },
@@ -2239,17 +2246,17 @@
   "website": "",
   "phone": ""
  },
- "6729": {
-  "osm_name": "平庭山荘",
-  "dist_m": 32,
-  "sim": 0.67,
-  "website": "",
-  "phone": ""
- },
  "471": {
   "osm_name": "奥中山高原温泉;朝朱の湯",
   "dist_m": 10,
   "sim": 0.95,
+  "website": "",
+  "phone": ""
+ },
+ "6729": {
+  "osm_name": "平庭山荘",
+  "dist_m": 32,
+  "sim": 0.67,
   "website": "",
   "phone": ""
  },
@@ -2281,17 +2288,17 @@
   "website": "",
   "phone": ""
  },
- "478": {
-  "osm_name": "ANA Crowne Plaza Appi Kogen Onsen",
-  "dist_m": 12,
-  "sim": 1.0,
-  "website": "",
-  "phone": ""
- },
  "544": {
   "osm_name": "沢内バーデン",
   "dist_m": 7,
   "sim": 0.67,
+  "website": "",
+  "phone": ""
+ },
+ "478": {
+  "osm_name": "ANA Crowne Plaza Appi Kogen Onsen",
+  "dist_m": 12,
+  "sim": 1.0,
   "website": "",
   "phone": ""
  },
@@ -2687,19 +2694,19 @@
   "website": "",
   "phone": ""
  },
- "669": {
-  "osm_name": "秋保温泉 秋保グランドホテル",
-  "dist_m": 41,
-  "sim": 0.75,
-  "website": "https://www.akiugrand.com/",
-  "phone": "+81 570 026 001"
- },
  "620": {
   "osm_name": "やくらい薬師の湯",
   "dist_m": 18,
   "sim": 0.71,
   "website": "",
   "phone": ""
+ },
+ "669": {
+  "osm_name": "秋保温泉 秋保グランドホテル",
+  "dist_m": 41,
+  "sim": 0.75,
+  "website": "https://www.akiugrand.com/",
+  "phone": "+81 570 026 001"
  },
  "621": {
   "osm_name": "極楽湯古川店",
@@ -2729,17 +2736,17 @@
   "website": "https://www.hotespa.net/hotels/sendai/",
   "phone": "+81 22 715 7077"
  },
- "7420": {
-  "osm_name": "鶴の湯",
-  "dist_m": 5,
-  "sim": 1.0,
-  "website": "",
-  "phone": ""
- },
  "595": {
   "osm_name": "金成延年閣",
   "dist_m": 2,
   "sim": 0.75,
+  "website": "",
+  "phone": ""
+ },
+ "7420": {
+  "osm_name": "鶴の湯",
+  "dist_m": 5,
+  "sim": 1.0,
   "website": "",
   "phone": ""
  },
@@ -2778,16 +2785,16 @@
   "website": "",
   "phone": ""
  },
- "11314": {
-  "osm_name": "Seleva",
-  "dist_m": 4,
+ "685": {
+  "osm_name": "旅館 三治郎",
+  "dist_m": 25,
   "sim": 1.0,
   "website": "",
   "phone": ""
  },
- "685": {
-  "osm_name": "旅館 三治郎",
-  "dist_m": 25,
+ "11314": {
+  "osm_name": "Seleva",
+  "dist_m": 4,
   "sim": 1.0,
   "website": "",
   "phone": ""
@@ -3023,6 +3030,13 @@
   "website": "",
   "phone": ""
  },
+ "106818": {
+  "osm_name": "サンホテル多賀城",
+  "dist_m": 5,
+  "sim": 0.6,
+  "website": "https://www.sunhotel-tagajo.com/",
+  "phone": "+81 22 362 3131"
+ },
  "11661": {
   "osm_name": "一景閣",
   "dist_m": 15,
@@ -3050,13 +3064,6 @@
   "sim": 0.84,
   "website": "",
   "phone": ""
- },
- "106818": {
-  "osm_name": "サンホテル多賀城",
-  "dist_m": 5,
-  "sim": 0.6,
-  "website": "https://www.sunhotel-tagajo.com/",
-  "phone": "+81 22 362 3131"
  },
  "7061": {
   "osm_name": "松島センチュリーホテル",
@@ -3107,6 +3114,13 @@
   "website": "",
   "phone": ""
  },
+ "7326": {
+  "osm_name": "セントラルフィットネスクラブ24",
+  "dist_m": 19,
+  "sim": 0.86,
+  "website": "https://www.central.co.jp/club/natoriminamisendai/",
+  "phone": "+81 22 381 6039"
+ },
  "7325": {
   "osm_name": "セントラルフィットネスクラブ",
   "dist_m": 2,
@@ -3127,13 +3141,6 @@
   "sim": 1.0,
   "website": "",
   "phone": ""
- },
- "7326": {
-  "osm_name": "セントラルフィットネスクラブ24",
-  "dist_m": 19,
-  "sim": 0.86,
-  "website": "https://www.central.co.jp/club/natoriminamisendai/",
-  "phone": "+81 22 381 6039"
  },
  "7003": {
   "osm_name": "グラン・スポール",
@@ -3275,19 +3282,19 @@
   "website": "http://yupoka01.ec-net.jp/",
   "phone": "+81 235 62 4855"
  },
- "596": {
-  "osm_name": "長沼温泉 ぽっぽの湯",
-  "dist_m": 19,
-  "sim": 1.0,
-  "website": "https://popponoyu.com",
-  "phone": "+81 235 64 4126"
- },
  "5007": {
   "osm_name": "百目鬼温泉",
   "dist_m": 6,
   "sim": 1.0,
   "website": "",
   "phone": ""
+ },
+ "596": {
+  "osm_name": "長沼温泉 ぽっぽの湯",
+  "dist_m": 19,
+  "sim": 1.0,
+  "website": "https://popponoyu.com",
+  "phone": "+81 235 64 4126"
  },
  "587": {
   "osm_name": "八森温泉;;ゆりんこ",
@@ -3310,17 +3317,17 @@
   "website": "",
   "phone": ""
  },
- "598": {
-  "osm_name": "なの花温泉;田田",
-  "dist_m": 6,
-  "sim": 0.93,
-  "website": "",
-  "phone": ""
- },
  "616": {
   "osm_name": "花笠温泉;ふくの湯",
   "dist_m": 3,
   "sim": 0.92,
+  "website": "",
+  "phone": ""
+ },
+ "598": {
+  "osm_name": "なの花温泉;田田",
+  "dist_m": 6,
+  "sim": 0.93,
   "website": "",
   "phone": ""
  },
@@ -3331,19 +3338,19 @@
   "website": "",
   "phone": ""
  },
- "90867": {
-  "osm_name": "ほほえみの宿滝の湯",
-  "dist_m": 22,
-  "sim": 1.0,
-  "website": "https://takinoyu.com/",
-  "phone": "+81-23-654-2211"
- },
  "648": {
   "osm_name": "山辺温泉保養センター",
   "dist_m": 46,
   "sim": 1.0,
   "website": "",
   "phone": ""
+ },
+ "90867": {
+  "osm_name": "ほほえみの宿滝の湯",
+  "dist_m": 22,
+  "sim": 1.0,
+  "website": "https://takinoyu.com/",
+  "phone": "+81-23-654-2211"
  },
  "681": {
   "osm_name": "日本の宿古釜",
@@ -3394,10 +3401,10 @@
   "website": "https://www.tdh-tsuruoka.co.jp/",
   "phone": "+81 235 24 7611"
  },
- "678": {
-  "osm_name": "蔵王 四季のホテル",
-  "dist_m": 28,
-  "sim": 1.0,
+ "627": {
+  "osm_name": "石亭小松",
+  "dist_m": 47,
+  "sim": 0.62,
   "website": "",
   "phone": ""
  },
@@ -3408,19 +3415,19 @@
   "website": "",
   "phone": ""
  },
+ "678": {
+  "osm_name": "蔵王 四季のホテル",
+  "dist_m": 28,
+  "sim": 1.0,
+  "website": "",
+  "phone": ""
+ },
  "663": {
   "osm_name": "ホテルキャピタルイン山形",
   "dist_m": 24,
   "sim": 1.0,
   "website": "",
   "phone": "+81 23 634 7400"
- },
- "627": {
-  "osm_name": "石亭小松",
-  "dist_m": 47,
-  "sim": 0.62,
-  "website": "",
-  "phone": ""
  },
  "78657": {
   "osm_name": "湯の花茶屋 新左衛門の湯",
@@ -3534,17 +3541,17 @@
   "website": "",
   "phone": ""
  },
- "638": {
-  "osm_name": "シンフォニーアネックス",
-  "dist_m": 14,
-  "sim": 0.87,
-  "website": "",
-  "phone": ""
- },
  "8007": {
   "osm_name": "ジョイフィット山形あかねヶ丘",
   "dist_m": 6,
   "sim": 1.0,
+  "website": "",
+  "phone": ""
+ },
+ "638": {
+  "osm_name": "シンフォニーアネックス",
+  "dist_m": 14,
+  "sim": 0.87,
   "website": "",
   "phone": ""
  },
